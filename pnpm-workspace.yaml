@@ -1,0 +1,19 @@
+packages:
+  - '.'
+
+# Security overrides. Keep in sync with the "pnpm.overrides" field in
+# package.json, which is used by pnpm < 10.
+overrides:
+  esbuild: ^0.25.0
+  picomatch: ^2.3.2
+  braces: ^3.0.3
+  vite: ^6.4.6
+
+onlyBuiltDependencies:
+  - esbuild
+  - '@parcel/watcher'
+
+# pnpm >= 12 spelling of the setting above.
+allowBuilds:
+  esbuild: true
+  '@parcel/watcher': true
